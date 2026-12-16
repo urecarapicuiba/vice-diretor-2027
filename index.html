@@ -1,0 +1,2243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Inscrição — Vice-Diretor Escolar URE Carapicuíba 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Handbook) */
+      --background: #ffffff;
+      --page-bg: #eceff3;
+      --card-border: #d6dbe1;
+      --card-shadow: 0 1px 2px rgba(22, 46, 81, 0.06), 0 4px 16px rgba(22, 46, 81, 0.05);
+      --surface-container-low: #f3f2f1;
+      --surface-container: #e8e7e5;
+      --surface-container-high: #dbdad9;
+
+      /* Ink */
+      --on-surface: #0b0c0c;
+      --on-surface-variant: #505a5f;
+
+      /* Rules */
+      --outline: #0b0c0c;
+      --outline-variant: #b1b4b6;
+
+      /* Accents */
+      --primary: #162e51;
+      --on-primary: #ffffff;
+      --primary-container: #d2e2f1;
+      --on-primary-container: #0c2d4a;
+      --secondary: #4c2c92;
+      --tertiary: #1a569e;
+      --error: #d4351c;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #1a569e;
+      --data-2: #c75a0a;
+      --data-3: #28a197;
+      --data-4: #4c2c92;
+      --data-context: #b1b4b6;
+
+      /* Semantic (accessible >= 4.5:1 on white) */
+      --positive: #00703c;
+      --positive-container: #e6f2ec;
+      --warning: #9a4204;
+      --warning-container: #fdf3e7;
+      --error-container: #fcf2f0;
+
+      /* Focus */
+      --focus-yellow: #ffdd00;
+      --focus: var(--primary);
+      --focus-ring: 3px solid var(--focus-yellow);
+      --focus-bar: inset 0 0 0 2px var(--on-surface);
+      --focus-underline: 0 -2px var(--focus-yellow), 0 4px var(--on-surface);
+
+      /* Fonts */
+      --font-headline: 'Public Sans', sans-serif;
+      --font-body: 'Public Sans', sans-serif;
+      --font-label: 'Public Sans', sans-serif;
+
+      /* Shape */
+      --rounded: 0;
+      --rounded-lg: 0;
+      --rounded-full: 0;
+
+      /* Style effects */
+      --top-index-rule: 6px solid var(--primary);
+      --inset-rule: 5px solid var(--tertiary);
+      --inset-rule-error: 5px solid var(--error);
+      --inset-rule-positive: 5px solid var(--positive);
+      --inset-rule-warning: 5px solid var(--warning);
+      --button-ground: 0 2px 0 #091526;
+      --button-ground-secondary: 0 2px 0 #858686;
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.35rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.95rem, 0.92rem + 0.15vw, 1.0625rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background: var(--page-bg);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1180px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Top index rule */
+    .index-header {
+      border-top: var(--top-index-rule);
+      border-bottom: 1px solid var(--on-surface);
+      padding: var(--space-sm) 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface);
+    }
+
+    /* Hero / Page Title Block */
+    .page-header {
+      display: grid;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-md);
+    }
+
+    .status-tag {
+      display: inline-block;
+      width: fit-content;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+    }
+
+    .status-tag--positive {
+      background: var(--positive-container);
+      color: var(--positive);
+    }
+
+    .status-tag--warning {
+      background: var(--warning-container);
+      color: var(--warning);
+    }
+
+    h1 {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--display-size);
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    h2 {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    h3 {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      line-height: 1.25;
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    .lede {
+      margin: 0;
+      max-width: 68ch;
+      color: var(--on-surface);
+    }
+
+    .legal-note {
+      margin: 0;
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      max-width: 72ch;
+    }
+
+    /* Key figures strip */
+    .key-figures {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-sm);
+    }
+
+    .figure-panel {
+      border-left: var(--inset-rule);
+      background: var(--background);
+      box-shadow: var(--card-shadow);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+    }
+
+    .figure-label {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--on-surface-variant);
+    }
+
+    .figure-value {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+
+    .figure-desc {
+      font-size: 0.875rem;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    /* Asymmetric 2/3 + 1/3 layout */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    .main-column {
+      display: grid;
+      gap: var(--space-lg);
+      background: var(--background);
+      border: 1px solid var(--card-border);
+      box-shadow: var(--card-shadow);
+      padding: var(--space-lg) var(--space-xl);
+    }
+
+    .form-section:last-of-type {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .side-column {
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    /* Utility bar */
+    .utility-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding: var(--space-sm) 0;
+      border-bottom: 1px solid var(--outline-variant);
+    }
+
+    .utility-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    .save-indicator {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Error summary box (white ground so error red meets 4.5:1) */
+    .error-summary {
+      border: 2px solid var(--error);
+      border-left: var(--inset-rule-error);
+      background: var(--background);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .error-summary[hidden] {
+      display: none;
+    }
+
+    .error-summary__title {
+      color: var(--error);
+      font-weight: 800;
+    }
+
+    .error-summary__list {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .error-summary__link {
+      background: none;
+      border: 0;
+      padding: var(--space-xs) 0;
+      font: 700 0.9375rem/1.3 var(--font-body);
+      color: var(--error);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .error-summary__link:hover {
+      text-decoration-thickness: 3px;
+    }
+
+    .error-summary__link:focus-visible {
+      outline: none;
+      background: var(--focus-yellow);
+      color: var(--on-surface);
+      text-decoration: none;
+      box-shadow: var(--focus-underline);
+    }
+
+    /* Form Steps */
+    .form-section {
+      display: grid;
+      gap: var(--space-md);
+      padding-bottom: var(--space-xl);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+
+    .step-heading {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 800;
+      font-size: 0.875rem;
+      font-variant-numeric: tabular-nums;
+      border-radius: var(--rounded);
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: start;
+    }
+
+    .field-group {
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+    }
+
+    .field-group--error {
+      border-left: var(--inset-rule-error);
+      padding-left: var(--space-md);
+      background: var(--background);
+    }
+
+    label, .group-label {
+      display: block;
+      font-weight: 700;
+      font-size: var(--body-size);
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .required-mark {
+      color: var(--error);
+      font-weight: 700;
+    }
+
+    .field-hint {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    .field-error {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--error);
+      background: var(--background);
+      margin: 0;
+    }
+
+    .field-error[hidden] {
+      display: none;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="url"],
+    input[type="number"],
+    input[type="date"],
+    textarea,
+    select {
+      width: 100%;
+      min-height: 44px;
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      color: var(--on-surface);
+      background: var(--background);
+      border: 2px solid var(--on-surface-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+
+    textarea {
+      min-height: 108px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 0;
+      box-shadow: var(--focus-bar);
+    }
+
+    .field-group--error input,
+    .field-group--error textarea {
+      border-color: var(--error);
+    }
+
+    /* Radio and Checkbox Options */
+    .option-list {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .option-item {
+      display: grid;
+      grid-template-columns: 24px minmax(0, 1fr);
+      gap: var(--space-sm);
+      align-items: start;
+      padding: var(--space-sm) var(--space-md);
+      border: 2px solid var(--outline-variant);
+      background: var(--background);
+      cursor: pointer;
+      min-height: 44px;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+
+    .option-item:hover {
+      border-color: var(--outline);
+      background: var(--surface-container-low);
+    }
+
+    .option-item--selected {
+      border-color: var(--primary);
+      background: var(--surface-container-low);
+    }
+
+    .option-item input[type="radio"],
+    .option-item input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      min-height: 22px;
+      margin: 2px 0 0 0;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .option-item input[type="radio"]:focus-visible,
+    .option-item input[type="checkbox"]:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 2px;
+      box-shadow: var(--focus-bar);
+    }
+
+    .option-text {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .option-title {
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+
+    .option-sub {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Inset Callouts */
+    .inset {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .inset--white {
+      background: var(--background);
+    }
+
+    .inset--positive {
+      border-left: var(--inset-rule-positive);
+      background: var(--background);
+    }
+
+    .inset--warning {
+      border-left: var(--inset-rule-warning);
+      background: var(--background);
+    }
+
+    .inset--error {
+      border-left: var(--inset-rule-error);
+      background: var(--background);
+    }
+
+    .inset[hidden] {
+      display: none;
+    }
+
+    .status-text--positive {
+      color: var(--positive);
+      font-weight: 700;
+    }
+
+    .status-text--warning {
+      color: var(--warning);
+      font-weight: 700;
+    }
+
+    .status-text--error {
+      color: var(--error);
+      font-weight: 700;
+    }
+
+    /* Experience calculator helper */
+    .calc-details {
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+    }
+
+    .calc-details summary {
+      font-weight: 700;
+      font-size: 0.9375rem;
+      color: var(--tertiary);
+      cursor: pointer;
+      padding: var(--space-xs) 0;
+      list-style-position: inside;
+    }
+
+    .calc-details summary:focus-visible {
+      outline: none;
+      background: var(--focus-yellow);
+      color: var(--on-surface);
+      box-shadow: var(--focus-underline);
+    }
+
+    .calc-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-sm);
+      align-items: end;
+      margin-top: var(--space-sm);
+    }
+
+    /* Live days feedback bar */
+    .days-readout {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-left: var(--inset-rule);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .days-readout--ok {
+      border-left: var(--inset-rule-positive);
+    }
+
+    .days-readout--bad {
+      border-left: var(--inset-rule-error);
+    }
+
+    /* Buttons (Handbook grounded ledge) */
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 1.2;
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 0;
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-lg);
+      box-shadow: var(--button-ground);
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+
+    .button:hover {
+      background: var(--on-primary-container);
+    }
+
+    .button--secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      box-shadow: var(--button-ground-secondary);
+      border: 1px solid var(--outline-variant);
+      font-weight: 600;
+      padding: var(--space-sm) var(--space-md);
+    }
+
+    .button--secondary:hover {
+      background: var(--surface-container);
+    }
+
+    .button:active {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+
+    .button:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 0;
+      box-shadow: var(--focus-bar);
+    }
+
+    .button[disabled] {
+      opacity: 0.6;
+      cursor: wait;
+      transform: none;
+    }
+
+    @media print {
+      html, body { background: #fff; }
+      .main-column { border: 0; box-shadow: none; padding: 0; }
+      .side-column, .index-header, .key-figures, .receipt-section .utility-actions { display: none !important; }
+      .workspace-grid { grid-template-columns: 1fr; }
+    }
+
+    .submit-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-md);
+      padding-top: var(--space-sm);
+    }
+
+    /* Sidebar Summary Lists */
+    .side-panel {
+      border-left: var(--inset-rule);
+      background: var(--background);
+      box-shadow: var(--card-shadow);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .side-panel--plain {
+      border-left: 0;
+      border-top: 3px solid var(--primary);
+      background: var(--background);
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    .summary-list {
+      margin: 0;
+      display: grid;
+      gap: 0;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      padding: var(--space-sm) 0;
+      border-bottom: 1px solid var(--outline-variant);
+      font-size: 0.9375rem;
+    }
+
+    .summary-row:last-child {
+      border-bottom: 0;
+    }
+
+    .summary-row dt {
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+
+    .summary-row dd {
+      margin: 0;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+
+    .badge-inline {
+      display: inline-block;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+    }
+
+    .badge-inline--pending {
+      background: var(--surface-container);
+      color: var(--on-surface);
+    }
+
+    .badge-inline--ok {
+      background: var(--positive-container);
+      color: var(--positive);
+    }
+
+    .badge-inline--error {
+      background: var(--background);
+      color: var(--error);
+      border: 1px solid var(--error);
+    }
+
+    /* Plain bullet list */
+    .plain-list {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: grid;
+      gap: var(--space-xs);
+      font-size: 0.9375rem;
+    }
+
+    /* Post-submission Receipt Section */
+    .receipt-section {
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .receipt-section[hidden] {
+      display: none;
+    }
+
+    .receipt-banner {
+      border-left: var(--inset-rule-positive);
+      border-top: 2px solid var(--positive);
+      border-right: 1px solid var(--outline-variant);
+      border-bottom: 1px solid var(--outline-variant);
+      background: var(--background);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .protocol-code {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      font-variant-numeric: tabular-nums;
+      color: var(--primary);
+      letter-spacing: 0.02em;
+    }
+
+    .receipt-table-wrap {
+      overflow-x: auto;
+    }
+
+    .receipt-list {
+      margin: 0;
+      border-top: 2px solid var(--on-surface);
+    }
+
+    .receipt-row {
+      display: grid;
+      grid-template-columns: minmax(160px, 34%) minmax(0, 1fr);
+      gap: var(--space-md);
+      padding: var(--space-sm) 0;
+      border-bottom: 1px solid var(--outline-variant);
+      align-items: baseline;
+    }
+
+    .receipt-row dt {
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+
+    .receipt-row dd {
+      margin: 0;
+      color: var(--on-surface);
+      overflow-wrap: anywhere;
+    }
+
+    .char-counter {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Responsive breakpoints */
+    @media (max-width: 860px) {
+      .workspace-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-md);
+      }
+      .calc-inner {
+        grid-template-columns: 1fr;
+      }
+      .main-column {
+        padding: var(--space-md);
+      }
+      .receipt-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-xs);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <!-- Index Header -->
+    <div class="index-header">
+      <span>Credenciamento 2027 · URE Região de Carapicuíba</span>
+      <span>Vice-Diretor Escolar · Tempo Parcial</span>
+    </div>
+
+    <!-- Header -->
+    <header class="page-header">
+      <span class="status-tag">Período de inscrição atualizado: 14/12/2026 a 08/01/2027</span>
+      <h1>Formulário de Inscrição — Vice-Diretor Escolar 2027</h1>
+      <p class="lede">
+        Cadastro reserva e seleção de docentes para a função de Vice-Diretor Escolar nas Unidades Escolares de Tempo Parcial da Unidade Regional de Ensino da Região de Carapicuíba.
+      </p>
+      <p class="legal-note">
+        Base normativa: Edital de Credenciamento 2027 (URE Carapicuíba), Resolução SEDUC nº 52/2022, Resolução SEDUC nº 9/2024 e Resolução SEDUC nº 115/2026. Isento de taxa de inscrição.
+      </p>
+
+      <div class="key-figures" aria-label="Requisitos principais do edital">
+        <div class="figure-panel">
+          <span class="figure-label">Período atualizado</span>
+          <span class="figure-value">14/12 a 08/01</span>
+          <p class="figure-desc">Inscrições abertas de 14/12/2026 até 08/01/2027, exclusivamente pela internet.</p>
+        </div>
+        <div class="figure-panel">
+          <span class="figure-label">Categorias elegíveis</span>
+          <span class="figure-value">Cat. A e Cat. F</span>
+          <p class="figure-desc">Exclusivo para Titular de Cargo (A) e Ocupante de Função-Atividade (F) da rede estadual.</p>
+        </div>
+        <div class="figure-panel">
+          <span class="figure-label">Tempo mínimo</span>
+          <span class="figure-value">1.095 dias</span>
+          <p class="figure-desc">Mínimo de 3 anos de efetivo exercício na docência da Rede Estadual de Ensino de SP.</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <div class="workspace-grid">
+      <main class="main-column">
+        <!-- Utility Bar -->
+        <div class="utility-bar">
+          <div class="utility-actions">
+            <button type="button" class="button button--secondary" id="btn-reset-form">Limpar formulário</button>
+          </div>
+          <span class="save-indicator" id="save-status" aria-live="polite"></span>
+        </div>
+
+        <!-- Form View -->
+        <form id="inscricao-form" novalidate="">
+          <!-- Campo-armadilha contra robôs: invisível para pessoas -->
+          <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
+            <label for="website">Não preencha este campo</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <!-- Accessible Error Summary -->
+          <div class="error-summary" id="error-summary" role="alert" tabindex="-1" hidden="">
+            <h2 class="error-summary__title">Revise os itens abaixo antes de concluir a inscrição</h2>
+            <ul class="error-summary__list" id="error-summary-list"></ul>
+          </div>
+
+          <!-- Passo 1 -->
+          <section class="form-section" aria-labelledby="step-1-heading">
+            <div class="step-heading">
+              <span class="step-badge" aria-hidden="true">1</span>
+              <h2 id="step-1-heading">Identificação e Vínculo Funcional</h2>
+            </div>
+
+            <div class="field-group" id="fg-nome">
+              <label for="nome">Nome completo <span class="required-mark">*</span></label>
+              <p class="field-hint">Informe seu nome completo conforme registro funcional na Secretaria da Educação.</p>
+              <input type="text" id="nome" name="nome" autocomplete="name" required="">
+              <p class="field-error" id="err-nome" hidden=""></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group" id="fg-cpf">
+                <label for="cpf">CPF <span class="required-mark">*</span></label>
+                <p class="field-hint">11 dígitos (formatação automática).</p>
+                <input type="text" id="cpf" name="cpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" required="">
+                <p class="field-error" id="err-cpf" hidden=""></p>
+              </div>
+              <div class="field-group" id="fg-rg">
+                <label for="rg">RG <span class="required-mark">*</span></label>
+                <p class="field-hint">Número do documento com dígito.</p>
+                <input type="text" id="rg" name="rg" maxlength="20" required="">
+                <p class="field-error" id="err-rg" hidden=""></p>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group" id="fg-email">
+                <label for="email">E-mail de contato <span class="required-mark">*</span></label>
+                <p class="field-hint">Utilizado para comunicações e acompanhamento da entrevista.</p>
+                <input type="email" id="email" name="email" autocomplete="email" required="">
+                <p class="field-error" id="err-email" hidden=""></p>
+              </div>
+              <div class="field-group" id="fg-telefone">
+                <label for="telefone">Telefone / WhatsApp <span class="required-mark">*</span></label>
+                <p class="field-hint">DDD + número para contato rápido.</p>
+                <input type="tel" id="telefone" name="telefone" inputmode="tel" maxlength="16" placeholder="(11) 90000-0000" required="">
+                <p class="field-error" id="err-telefone" hidden=""></p>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group" id="fg-escola">
+                <label for="escola">Unidade Escolar de sede / classificação <span class="required-mark">*</span></label>
+                <p class="field-hint">Escola estadual onde possui preferência de atribuição ou sede.</p>
+                <input type="text" id="escola" name="escola" required="">
+                <p class="field-error" id="err-escola" hidden=""></p>
+              </div>
+              <div class="field-group" id="fg-disciplina">
+                <label for="disciplina">Cargo / Componente curricular</label>
+                <p class="field-hint">Ex.: PEB II — Língua Portuguesa ou PEB I.</p>
+                <input type="text" id="disciplina" name="disciplina">
+              </div>
+            </div>
+
+            <div class="field-group" id="fg-categoria">
+              <span class="group-label" id="lbl-categoria">Categoria funcional na Rede Estadual de Ensino de SP <span class="required-mark">*</span></span>
+              <p class="field-hint">Item I.2 do Edital: o processo é exclusivo para docentes das Categorias A e F.</p>
+              <div class="option-list" role="radiogroup" aria-labelledby="lbl-categoria">
+                <label class="option-item" for="cat-a">
+                  <input type="radio" id="cat-a" name="categoria" value="A">
+                  <span class="option-text">
+                    <span class="option-title">Categoria A — Titular de Cargo</span>
+                    <span class="option-sub">Docente efetivo titular de cargo na rede estadual de São Paulo.</span>
+                  </span>
+                </label>
+                <label class="option-item" for="cat-f">
+                  <input type="radio" id="cat-f" name="categoria" value="F">
+                  <span class="option-text">
+                    <span class="option-title">Categoria F — Ocupante de Função-Atividade (OFA)</span>
+                    <span class="option-sub">Docente estável ocupante de função-atividade na rede estadual de São Paulo.</span>
+                  </span>
+                </label>
+                <label class="option-item" for="cat-outra">
+                  <input type="radio" id="cat-outra" name="categoria" value="OUTRA">
+                  <span class="option-text">
+                    <span class="option-title">Outra categoria funcional (O, V, eventual, etc.)</span>
+                    <span class="option-sub">Não atende ao requisito de vínculo do Item I.2.</span>
+                  </span>
+                </label>
+              </div>
+              <p class="field-error" id="err-categoria" hidden=""></p>
+            </div>
+
+            <div class="inset inset--error" id="alert-categoria-outra" hidden="">
+              <strong class="status-text--error">Categoria não elegível para este Edital</strong>
+              <p class="legal-note">Nos termos do Item I.2, o credenciamento é exclusivo para docentes Titulares de Cargo (Categoria A) e Ocupantes de Função-Atividade (Categoria F) da rede estadual de São Paulo.</p>
+            </div>
+          </section>
+
+          <!-- Passo 2 -->
+          <section class="form-section" aria-labelledby="step-2-heading">
+            <div class="step-heading">
+              <span class="step-badge" aria-hidden="true">2</span>
+              <h2 id="step-2-heading">Experiência Docente (Mínimo de 1.095 dias)</h2>
+            </div>
+
+            <div class="field-group" id="fg-dias">
+              <label for="diasDocencia">Tempo total de efetivo exercício na docência da Rede Estadual (em dias) <span class="required-mark">*</span></label>
+              <p class="field-hint">Informe exatamente a quantidade de dias registrada na Declaração emitida pela Unidade Escolar. Exige-se o mínimo de 1.095 dias (3 anos).</p>
+              <input type="number" id="diasDocencia" name="diasDocencia" min="0" max="20000" step="1" placeholder="Ex.: 1460" required="">
+              <p class="field-error" id="err-dias" hidden=""></p>
+            </div>
+
+            <div class="days-readout" id="days-readout" aria-live="polite">
+              <span id="days-conversion">Informe o número de dias para verificar a equivalência em anos.</span>
+              <span id="days-status-badge" class="badge-inline badge-inline--pending">Aguardando</span>
+            </div>
+
+            <details class="calc-details">
+              <summary>Calcular estimativa de dias a partir da data de início na docência</summary>
+              <p class="field-hint">Ferramenta auxiliar para estimar dias corridos até 14/12/2026 (não substitui a contagem oficial da Declaração assinada pelo Diretor).</p>
+              <div class="calc-inner">
+                <div class="field-group">
+                  <label for="dataInicioCalc">Data de início de exercício docente</label>
+                  <input type="date" id="dataInicioCalc" max="2026-12-14">
+                </div>
+                <button type="button" class="button button--secondary" id="btn-calc-dias">Aplicar estimativa</button>
+              </div>
+            </details>
+
+            <div class="field-group" id="fg-declaracao-tempo">
+              <div class="option-list">
+                <label class="option-item" for="confirmaDeclaracaoTempo">
+                  <input type="checkbox" id="confirmaDeclaracaoTempo" name="confirmaDeclaracaoTempo">
+                  <span class="option-text">
+                    <span class="option-title">Possuo Declaração atualizada de Tempo de Serviço em dias <span class="required-mark">*</span></span>
+                    <span class="option-sub">Emitida pela Unidade Escolar e devidamente assinada pelo Diretor de Escola/Escolar (Item III.3).</span>
+                  </span>
+                </label>
+              </div>
+              <p class="field-error" id="err-declaracao-tempo" hidden=""></p>
+            </div>
+          </section>
+
+          <!-- Passo 3 -->
+          <section class="form-section" aria-labelledby="step-3-heading">
+            <div class="step-heading">
+              <span class="step-badge" aria-hidden="true">3</span>
+              <h2 id="step-3-heading">Formação Acadêmica Exigida</h2>
+            </div>
+
+            <div class="field-group" id="fg-formacao">
+              <span class="group-label" id="lbl-formacao">Selecione o título que comprova o requisito mínimo (Item II.1) <span class="required-mark">*</span></span>
+              <p class="field-hint">É obrigatório possuir Diploma e Histórico Escolar (e certificado EFAPE, quando aplicável) para anexar na pasta do Google Drive.</p>
+              <div class="option-list" role="radiogroup" aria-labelledby="lbl-formacao">
+                <label class="option-item" for="form-pedagogia">
+                  <input type="radio" id="form-pedagogia" name="formacao" value="pedagogia">
+                  <span class="option-text">
+                    <span class="option-title">Licenciatura Plena em Pedagogia</span>
+                    <span class="option-sub">Diploma devidamente registrado e Histórico Escolar.</span>
+                  </span>
+                </label>
+                <label class="option-item" for="form-stricto">
+                  <input type="radio" id="form-stricto" name="formacao" value="stricto">
+                  <span class="option-text">
+                    <span class="option-title">Mestrado ou Doutorado na área de Educação</span>
+                    <span class="option-sub">Área de concentração em Gestão Escolar ou Gestão Educacional.</span>
+                  </span>
+                </label>
+                <label class="option-item" for="form-especializacao">
+                  <input type="radio" id="form-especializacao" name="formacao" value="especializacao">
+                  <span class="option-text">
+                    <span class="option-title">Especialização em Educação (Gestão Escolar) — mínimo 800 horas</span>
+                    <span class="option-sub">Certificado de conclusão de pós-graduação na área de formação de especialista em Educação com carga horária mínima de 800h.</span>
+                  </span>
+                </label>
+                <label class="option-item" for="form-efape">
+                  <input type="radio" id="form-efape" name="formacao" value="efape">
+                  <span class="option-text">
+                    <span class="option-title">Licenciatura Plena em qualquer componente + Curso de Gestão Escolar EFAPE</span>
+                    <span class="option-sub">Diploma de Licenciatura Plena acompanhado de certificado de curso com foco em gestão escolar ofertado pela EFAPE.</span>
+                  </span>
+                </label>
+                <label class="option-item" for="form-nenhuma">
+                  <input type="radio" id="form-nenhuma" name="formacao" value="nenhuma">
+                  <span class="option-text">
+                    <span class="option-title">Não possuo nenhuma das formações listadas acima</span>
+                    <span class="option-sub">Não atende aos requisitos mínimos do Item II.1.</span>
+                  </span>
+                </label>
+              </div>
+              <p class="field-error" id="err-formacao" hidden=""></p>
+            </div>
+
+            <div class="inset inset--error" id="alert-formacao-nenhuma" hidden="">
+              <strong class="status-text--error">Formação acadêmica não atende ao Edital</strong>
+              <p class="legal-note">Para designação na função de Vice-Diretor Escolar, é indispensável comprovar ao menos uma das quatro formações previstas no Item II.1.</p>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group" id="fg-instituicao">
+                <label for="instituicao">Instituição de ensino do título informado <span class="required-mark">*</span></label>
+                <p class="field-hint">Nome da faculdade, universidade ou instituição emissora.</p>
+                <input type="text" id="instituicao" name="instituicao" required="">
+                <p class="field-error" id="err-instituicao" hidden=""></p>
+              </div>
+              <div class="field-group" id="fg-ano-conclusao">
+                <label for="anoConclusao">Ano de conclusão <span class="required-mark">*</span></label>
+                <p class="field-hint">Ano de colação ou conclusão do curso.</p>
+                <input type="number" id="anoConclusao" name="anoConclusao" min="1970" max="2026" placeholder="Ex.: 2019" required="">
+                <p class="field-error" id="err-ano-conclusao" hidden=""></p>
+              </div>
+            </div>
+
+            <div class="field-group" id="fg-curso-efape" hidden="">
+              <label for="cursoEfape">Nome do curso de Gestão Escolar ofertado pela EFAPE <span class="required-mark">*</span></label>
+              <p class="field-hint">Obrigatório para candidatos com Licenciatura Plena em outro componente curricular.</p>
+              <input type="text" id="cursoEfape" name="cursoEfape" placeholder="Ex.: Formação em Gestão Escolar — EFAPE">
+              <p class="field-error" id="err-curso-efape" hidden=""></p>
+            </div>
+          </section>
+
+          <!-- Passo 4 -->
+          <section class="form-section" aria-labelledby="step-4-heading">
+            <div class="step-heading">
+              <span class="step-badge" aria-hidden="true">4</span>
+              <h2 id="step-4-heading">Link do Google Drive — Plano de Trabalho e Documentos</h2>
+            </div>
+
+            <div class="inset">
+              <strong>Documentos obrigatórios na pasta compartilhada (Item III)</strong>
+              <ul class="plain-list">
+                <li><strong>Formação Acadêmica:</strong> Cópia digitalizada do Diploma e Histórico Escolar (e certificado EFAPE, se aplicável).</li>
+                <li><strong>Tempo de Serviço:</strong> Declaração atualizada emitida pela Unidade Escolar e assinada pelo Diretor, constando o tempo em dias.</li>
+                <li><strong>Plano de Trabalho Simplificado / Memorial Profissional:</strong> Síntese das intenções de gestão e contribuição pedagógico-administrativa.</li>
+              </ul>
+            </div>
+
+            <div class="field-group" id="fg-drive">
+              <label for="driveLink">Link do Google Drive com o Plano de Trabalho e documentos digitalizados <span class="required-mark">*</span></label>
+              <p class="field-hint">Cole o endereço completo da pasta ou arquivo compartilhado (exemplo de formato: drive.google.com/drive/folders/...). Configure o acesso como “Qualquer pessoa com o link pode visualizar”.</p>
+              <input type="url" id="driveLink" name="driveLink" placeholder="drive.google.com/drive/folders/..." required="">
+              <p class="field-error" id="err-drive" hidden=""></p>
+            </div>
+
+            <div class="inset inset--warning" id="alert-drive-domain" hidden="">
+              <strong class="status-text--warning">Verifique o endereço informado</strong>
+              <p class="legal-note">O endereço informado é válido, porém não pertence ao domínio do Google Drive (drive.google.com ou docs.google.com). Confira se o link dá acesso direto aos arquivos solicitados.</p>
+            </div>
+
+            <div class="field-group" id="fg-docs-check">
+              <span class="group-label">Conferência dos arquivos inseridos no Google Drive <span class="required-mark">*</span></span>
+              <p class="field-hint">Confirme que todos os documentos digitalizados abaixo constam no link compartilhado (Item V.5).</p>
+              <div class="option-list">
+                <label class="option-item" for="docDiploma">
+                  <input type="checkbox" id="docDiploma" name="docDiploma">
+                  <span class="option-text">
+                    <span class="option-title">Diploma e Histórico Escolar digitalizados (e certificado EFAPE, se aplicável)</span>
+                  </span>
+                </label>
+                <label class="option-item" for="docTempo">
+                  <input type="checkbox" id="docTempo" name="docTempo">
+                  <span class="option-text">
+                    <span class="option-title">Declaração de Tempo de Serviço em dias assinada pelo Diretor</span>
+                  </span>
+                </label>
+                <label class="option-item" for="docPlano">
+                  <input type="checkbox" id="docPlano" name="docPlano">
+                  <span class="option-text">
+                    <span class="option-title">Plano de Trabalho Simplificado / Memorial Profissional</span>
+                  </span>
+                </label>
+              </div>
+              <p class="field-error" id="err-docs-check" hidden=""></p>
+            </div>
+
+            <div class="field-group" id="fg-sintese">
+              <label for="sintesePlano">Síntese do Plano de Trabalho / Intenções de Gestão (opcional)</label>
+              <p class="field-hint">Resumo breve sobre metas de aprendizagem, clima escolar, permanência estudantil e articulação com a equipe gestora (CGP/CGPG e Diretor).</p>
+              <textarea id="sintesePlano" name="sintesePlano" maxlength="600" placeholder="Descreva brevemente suas prioridades de gestão para 2027..."></textarea>
+              <span class="char-counter" id="sintese-counter">0 / 600 caracteres</span>
+            </div>
+          </section>
+
+          <!-- Passo 5 -->
+          <section class="form-section" aria-labelledby="step-5-heading">
+            <div class="step-heading">
+              <span class="step-badge" aria-hidden="true">5</span>
+              <h2 id="step-5-heading">Termos da LGPD e Declarações Finais</h2>
+            </div>
+
+            <div class="inset">
+              <strong>Tratamento de Dados Pessoais — LGPD (Item IX)</strong>
+              <p class="legal-note">
+                Nos termos da Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais), os dados coletados nesta inscrição destinam-se estritamente aos procedimentos de análise documental, entrevista, classificação e convocação conduzidos pela Unidade Regional de Ensino da Região de Carapicuíba.
+              </p>
+            </div>
+
+            <div class="field-group" id="fg-lgpd">
+              <div class="option-list">
+                <label class="option-item" for="aceiteLgpd">
+                  <input type="checkbox" id="aceiteLgpd" name="aceiteLgpd">
+                  <span class="option-text">
+                    <span class="option-title">Aceito os termos da LGPD (Lei nº 13.709/2018) <span class="required-mark">*</span></span>
+                    <span class="option-sub">Autorizo expressamente o tratamento dos meus dados pessoais pela URE de Carapicuíba para fins exclusivos deste Processo Seletivo de Credenciamento 2027.</span>
+                  </span>
+                </label>
+                <label class="option-item" for="aceiteEdital">
+                  <input type="checkbox" id="aceiteEdital" name="aceiteEdital">
+                  <span class="option-text">
+                    <span class="option-title">Declaro veracidade das informações e ciência das normas do Edital <span class="required-mark">*</span></span>
+                    <span class="option-sub">Estou ciente de que a inscrição implica aceitação irrestrita do Edital, realização obrigatória de Entrevista Estruturada e acompanhamento das publicações no DOE e no portal da URE Carapicuíba.</span>
+                  </span>
+                </label>
+              </div>
+              <p class="field-error" id="err-lgpd" hidden=""></p>
+            </div>
+
+            <div class="inset inset--error" id="alert-envio" role="alert" hidden>
+              <strong class="status-text--error">Não foi possível enviar a inscrição</strong>
+              <p class="legal-note" id="alert-envio-msg"></p>
+            </div>
+
+            <div class="submit-row">
+              <button type="submit" class="button" id="btn-submit">Enviar inscrição</button>
+              <span class="save-indicator" id="submit-readiness" aria-live="polite">Botão habilitado: clique em Enviar inscrição para validar e registrar.</span>
+            </div>
+          </section>
+        </form>
+
+        <!-- Post-submission Receipt View -->
+        <section class="receipt-section" id="receipt-section" aria-labelledby="receipt-heading" hidden="">
+          <div class="receipt-banner">
+            <span class="status-tag status-tag--positive">Inscrição validada e registrada</span>
+            <h2 id="receipt-heading">Comprovante de Inscrição — Vice-Diretor Escolar 2027</h2>
+            <p class="lede">Protocolo de conferência gerado:</p>
+            <div class="protocol-code" id="receipt-protocol">—</div>
+            <p class="legal-note" id="receipt-timestamp">—</p>
+            <p class="legal-note">Os dados desta inscrição foram enviados por e-mail à Comissão da URE Carapicuíba. Guarde o número de protocolo.</p>
+          </div>
+
+          <div class="inset">
+            <strong>Próximas etapas após a inscrição (Itens VI, VII e VIII)</strong>
+            <ul class="plain-list">
+              <li>A Comissão da URE Carapicuíba realizará a análise documental após o encerramento das inscrições em <strong>08/01/2027</strong>.</li>
+              <li>Candidatos com inscrição deferida serão convocados no portal da URE Carapicuíba para a <strong>Entrevista Estruturada obrigatória</strong>.</li>
+              <li>A Classificação Final será publicada no portal da URE e a homologação divulgada no <strong>Diário Oficial do Estado de São Paulo (DOE)</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="receipt-table-wrap">
+            <h3>Resumo dos dados declarados</h3>
+            <dl class="receipt-list" id="receipt-summary-list"></dl>
+          </div>
+
+          <div class="utility-actions">
+            <button type="button" class="button" id="btn-export-receipt">Exportar comprovante (.txt)</button>
+            <button type="button" class="button button--secondary" id="btn-print-receipt">Imprimir / salvar em PDF</button>
+            <button type="button" class="button button--secondary" id="btn-new-submission">Iniciar nova inscrição</button>
+          </div>
+        </section>
+      </main>
+
+      <!-- Right Column: Live Eligibility & Edital Summary -->
+      <aside class="side-column" aria-label="Painel de verificação e regras do edital">
+        <div class="side-panel" id="eligibility-panel" aria-live="polite" style="border-left-color: var(--tertiary);">
+          <div>
+            <span class="figure-label">Conferência em tempo real</span>
+            <h2 id="elig-verdict-title">Checklist (0/5 critérios)</h2>
+          </div>
+          <p class="legal-note" id="elig-verdict-desc">Acompanhe abaixo o atendimento aos critérios exigidos pelo Edital 2027.</p>
+          <dl class="summary-list">
+            <div class="summary-row">
+              <dt>Categoria (A ou F)</dt>
+              <dd><span id="chk-cat" class="badge-inline badge-inline--pending">Pendente</span></dd>
+            </div>
+            <div class="summary-row">
+              <dt>Docência (≥ 1.095 dias)</dt>
+              <dd><span id="chk-dias" class="badge-inline badge-inline--pending">Pendente</span></dd>
+            </div>
+            <div class="summary-row">
+              <dt>Formação acadêmica</dt>
+              <dd><span id="chk-form" class="badge-inline badge-inline--pending">Pendente</span></dd>
+            </div>
+            <div class="summary-row">
+              <dt>Google Drive + 3 docs</dt>
+              <dd><span id="chk-drive" class="badge-inline badge-inline--pending">Pendente</span></dd>
+            </div>
+            <div class="summary-row">
+              <dt>LGPD e ciência do Edital</dt>
+              <dd><span id="chk-lgpd" class="badge-inline badge-inline--pending">Pendente</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="side-panel side-panel--plain">
+          <h3>Cronograma e Normas</h3>
+          <dl class="summary-list">
+            <div class="summary-row">
+              <dt>Início das inscrições</dt>
+              <dd>14/12/2026</dd>
+            </div>
+            <div class="summary-row">
+              <dt>Término das inscrições</dt>
+              <dd>08/01/2027</dd>
+            </div>
+            <div class="summary-row">
+              <dt>Taxa de participação</dt>
+              <dd>Isento</dd>
+            </div>
+            <div class="summary-row">
+              <dt>Modalidade escolar</dt>
+              <dd>Tempo Parcial</dd>
+            </div>
+            <div class="summary-row">
+              <dt>Entrevista</dt>
+              <dd>Obrigatória</dd>
+            </div>
+            <div class="summary-row">
+              <dt>Homologação</dt>
+              <dd>DOE-SP</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="side-panel side-panel--plain">
+          <h3>Critérios da Entrevista (Item VI.4)</h3>
+          <ul class="plain-list">
+            <li>Alinhamento às diretrizes pedagógicas e metas da SEDUC-SP.</li>
+            <li>Comunicação interpessoal e mediação de conflitos na comunidade escolar.</li>
+            <li>Visão estratégica sobre permanência, frequência e aprendizagem.</li>
+            <li>Trabalho articulado com a equipe gestora (CGP/CGPG e Diretor Escolar).</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+
+  <script>
+    // ===================== CONFIGURAÇÃO =====================
+    // Endereço /exec da implantação do Google Apps Script que recebe as inscrições.
+    const API_URL = 'https://script.google.com/macros/s/AKfycbwOyudr5mAHunnZ-D3l2yMo_5fBW58CfhoLJZ1HIciGHgfRxYHvAJJ0VASx1fV8bAca/exec';
+    // ========================================================
+    const MIN_DOCENCIA_DIAS = 1095;
+
+    const FORMACAO_LABELS = {
+      pedagogia: `Licenciatura Plena em Pedagogia`,
+      stricto: `Mestrado ou Doutorado em Educação (Gestão Escolar / Educacional)`,
+      especializacao: `Especialização em Educação — Gestão Escolar (mín. 800h)`,
+      efape: `Licenciatura Plena em qualquer componente + Curso de Gestão Escolar EFAPE`,
+      nenhuma: `Nenhuma das formações exigidas`
+    };
+
+    const CATEGORIA_LABELS = {
+      A: `Categoria A — Titular de Cargo`,
+      F: `Categoria F — Ocupante de Função-Atividade (OFA)`,
+      OUTRA: `Outra categoria funcional (não elegível)`
+    };
+
+    let appData = {
+      submitted: false,
+      protocol: '',
+      submittedAt: '',
+      fields: {
+        nome: '',
+        cpf: '',
+        rg: '',
+        email: '',
+        telefone: '',
+        escola: '',
+        disciplina: '',
+        categoria: '',
+        diasDocencia: '',
+        confirmaDeclaracaoTempo: false,
+        formacao: '',
+        instituicao: '',
+        anoConclusao: '',
+        cursoEfape: '',
+        driveLink: '',
+        docDiploma: false,
+        docTempo: false,
+        docPlano: false,
+        sintesePlano: '',
+        aceiteLgpd: false,
+        aceiteEdital: false
+      }
+    };
+
+    function getEl(id) {
+      return document.getElementById(id);
+    }
+
+    function formatCpf(raw) {
+      const digits = String(raw || '').replace(/\D/g, '').slice(0, 11);
+      if (digits.length <= 3) return digits;
+      if (digits.length <= 6) return `${digits.slice(0, 3)}.${digits.slice(3)}`;
+      if (digits.length <= 9) return `${digits.slice(0, 3)}.${digits.slice(3, 6)}.${digits.slice(6)}`;
+      return `${digits.slice(0, 3)}.${digits.slice(3, 6)}.${digits.slice(6, 9)}-${digits.slice(9)}`;
+    }
+
+    function formatPhone(raw) {
+      const digits = String(raw || '').replace(/\D/g, '').slice(0, 11);
+      if (digits.length <= 2) return digits;
+      if (digits.length <= 6) return `(${digits.slice(0, 2)}) ${digits.slice(2)}`;
+      if (digits.length <= 10) return `(${digits.slice(0, 2)}) ${digits.slice(2, 6)}-${digits.slice(6)}`;
+      return `(${digits.slice(0, 2)}) ${digits.slice(2, 7)}-${digits.slice(7)}`;
+    }
+
+    function isValidCpfDigits(cpfStr) {
+      const d = String(cpfStr || '').replace(/\D/g, '');
+      if (d.length !== 11) return false;
+      if (/^(\d)\1{10}$/.test(d)) return false;
+      let sum = 0;
+      for (let i = 0; i < 9; i++) sum += parseInt(d.charAt(i), 10) * (10 - i);
+      let check1 = (sum * 10) % 11;
+      if (check1 === 10) check1 = 0;
+      if (check1 !== parseInt(d.charAt(9), 10)) return false;
+      sum = 0;
+      for (let i = 0; i < 10; i++) sum += parseInt(d.charAt(i), 10) * (11 - i);
+      let check2 = (sum * 10) % 11;
+      if (check2 === 10) check2 = 0;
+      return check2 === parseInt(d.charAt(10), 10);
+    }
+
+    function parseUrlSafely(raw) {
+      const trimmed = String(raw || '').trim();
+      if (!trimmed) return { valid: false, isDrive: false, normalized: '' };
+      let candidate = trimmed;
+      if (!/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(candidate)) {
+        candidate = `https:${'//'.slice(0)}` + '//' + candidate;
+      }
+      try {
+        const parsed = new URL(candidate);
+        const validProto = parsed.protocol === 'https:' || parsed.protocol === 'http:';
+        const host = parsed.hostname.toLowerCase();
+        const isDrive = host === 'drive.google.com' || host === 'docs.google.com' || host.endsWith('.drive.google.com');
+        return {
+          valid: validProto && host.includes('.'),
+          isDrive: isDrive,
+          normalized: candidate
+        };
+      } catch (e) {
+        return { valid: false, isDrive: false, normalized: trimmed };
+      }
+    }
+
+    function daysToBreakdown(totalDays) {
+      const n = parseInt(totalDays, 10);
+      if (isNaN(n) || n < 0) return '';
+      const years = Math.floor(n / 365);
+      const remAfterYears = n % 365;
+      const months = Math.floor(remAfterYears / 30);
+      const days = remAfterYears % 30;
+      const parts = [];
+      if (years > 0) parts.push(`${years} ${years === 1 ? 'ano' : 'anos'}`);
+      if (months > 0) parts.push(`${months} ${months === 1 ? 'mês' : 'meses'}`);
+      if (days > 0 || parts.length === 0) parts.push(`${days} ${days === 1 ? 'dia' : 'dias'}`);
+      return parts.join(', ');
+    }
+
+    function collectFormData() {
+      const f = appData.fields;
+      const nome = getEl('nome');
+      const cpf = getEl('cpf');
+      const rg = getEl('rg');
+      const email = getEl('email');
+      const telefone = getEl('telefone');
+      const escola = getEl('escola');
+      const disciplina = getEl('disciplina');
+      const diasDocencia = getEl('diasDocencia');
+      const confirmaDeclaracaoTempo = getEl('confirmaDeclaracaoTempo');
+      const instituicao = getEl('instituicao');
+      const anoConclusao = getEl('anoConclusao');
+      const cursoEfape = getEl('cursoEfape');
+      const driveLink = getEl('driveLink');
+      const docDiploma = getEl('docDiploma');
+      const docTempo = getEl('docTempo');
+      const docPlano = getEl('docPlano');
+      const sintesePlano = getEl('sintesePlano');
+      const aceiteLgpd = getEl('aceiteLgpd');
+      const aceiteEdital = getEl('aceiteEdital');
+
+      const catChecked = document.querySelector('input[name="categoria"]:checked');
+      const formChecked = document.querySelector('input[name="formacao"]:checked');
+
+      f.nome = nome ? nome.value : '';
+      f.cpf = cpf ? cpf.value : '';
+      f.rg = rg ? rg.value : '';
+      f.email = email ? email.value : '';
+      f.telefone = telefone ? telefone.value : '';
+      f.escola = escola ? escola.value : '';
+      f.disciplina = disciplina ? disciplina.value : '';
+      f.categoria = catChecked ? catChecked.value : '';
+      f.diasDocencia = diasDocencia ? diasDocencia.value : '';
+      f.confirmaDeclaracaoTempo = confirmaDeclaracaoTempo ? confirmaDeclaracaoTempo.checked : false;
+      f.formacao = formChecked ? formChecked.value : '';
+      f.instituicao = instituicao ? instituicao.value : '';
+      f.anoConclusao = anoConclusao ? anoConclusao.value : '';
+      f.cursoEfape = cursoEfape ? cursoEfape.value : '';
+      f.driveLink = driveLink ? driveLink.value : '';
+      f.docDiploma = docDiploma ? docDiploma.checked : false;
+      f.docTempo = docTempo ? docTempo.checked : false;
+      f.docPlano = docPlano ? docPlano.checked : false;
+      f.sintesePlano = sintesePlano ? sintesePlano.value : '';
+      f.aceiteLgpd = aceiteLgpd ? aceiteLgpd.checked : false;
+      f.aceiteEdital = aceiteEdital ? aceiteEdital.checked : false;
+    }
+
+    function applyFormDataToDOM() {
+      const f = appData.fields;
+      const setVal = (id, val) => {
+        const el = getEl(id);
+        if (el) el.value = val || '';
+      };
+      const setChecked = (id, bool) => {
+        const el = getEl(id);
+        if (el) el.checked = Boolean(bool);
+      };
+
+      setVal('nome', f.nome);
+      setVal('cpf', f.cpf);
+      setVal('rg', f.rg);
+      setVal('email', f.email);
+      setVal('telefone', f.telefone);
+      setVal('escola', f.escola);
+      setVal('disciplina', f.disciplina);
+      setVal('diasDocencia', f.diasDocencia);
+      setChecked('confirmaDeclaracaoTempo', f.confirmaDeclaracaoTempo);
+      setVal('instituicao', f.instituicao);
+      setVal('anoConclusao', f.anoConclusao);
+      setVal('cursoEfape', f.cursoEfape);
+      setVal('driveLink', f.driveLink);
+      setChecked('docDiploma', f.docDiploma);
+      setChecked('docTempo', f.docTempo);
+      setChecked('docPlano', f.docPlano);
+      setVal('sintesePlano', f.sintesePlano);
+      setChecked('aceiteLgpd', f.aceiteLgpd);
+      setChecked('aceiteEdital', f.aceiteEdital);
+
+      document.querySelectorAll('input[name="categoria"]').forEach((r) => {
+        r.checked = r.value === f.categoria;
+      });
+      document.querySelectorAll('input[name="formacao"]').forEach((r) => {
+        r.checked = r.value === f.formacao;
+      });
+
+      refreshDynamicUI();
+      if (appData.submitted) {
+        showReceiptView();
+      } else {
+        showFormView();
+      }
+    }
+
+    function updateOptionSelectionStyles() {
+      document.querySelectorAll('.option-item').forEach((label) => {
+        const input = label.querySelector('input');
+        if (!input) return;
+        if (input.checked) {
+          label.classList.add('option-item--selected');
+        } else {
+          label.classList.remove('option-item--selected');
+        }
+      });
+    }
+
+    function setBadgeState(el, state, text) {
+      if (!el) return;
+      el.className = 'badge-inline';
+      if (state === 'ok') {
+        el.classList.add('badge-inline--ok');
+      } else if (state === 'error') {
+        el.classList.add('badge-inline--error');
+      } else {
+        el.classList.add('badge-inline--pending');
+      }
+      el.textContent = text;
+    }
+
+    function refreshDynamicUI() {
+      const f = appData.fields;
+      updateOptionSelectionStyles();
+
+      // Category ineligibility banner
+      const alertCat = getEl('alert-categoria-outra');
+      if (alertCat) alertCat.hidden = f.categoria !== 'OUTRA';
+
+      // Formacao ineligibility banner & conditional EFAPE field
+      const alertForm = getEl('alert-formacao-nenhuma');
+      if (alertForm) alertForm.hidden = f.formacao !== 'nenhuma';
+      const fgEfape = getEl('fg-curso-efape');
+      if (fgEfape) fgEfape.hidden = f.formacao !== 'efape';
+
+      // Days conversion & status
+      const daysReadout = getEl('days-readout');
+      const daysConv = getEl('days-conversion');
+      const daysBadge = getEl('days-status-badge');
+      const diasNum = parseInt(f.diasDocencia, 10);
+
+      if (f.diasDocencia === '' || isNaN(diasNum)) {
+        if (daysReadout) daysReadout.className = 'days-readout';
+        if (daysConv) daysConv.textContent = `Informe o número de dias para verificar a equivalência em anos.`;
+        setBadgeState(daysBadge, 'pending', `Aguardando`);
+      } else if (diasNum >= MIN_DOCENCIA_DIAS) {
+        if (daysReadout) daysReadout.className = 'days-readout days-readout--ok';
+        if (daysConv) daysConv.textContent = `Equivalência aproximada: ${daysToBreakdown(diasNum)} (${diasNum} dias).`;
+        setBadgeState(daysBadge, 'ok', `Atende ao mínimo`);
+      } else {
+        if (daysReadout) daysReadout.className = 'days-readout days-readout--bad';
+        const missing = MIN_DOCENCIA_DIAS - diasNum;
+        if (daysConv) daysConv.textContent = `Equivalência aproximada: ${daysToBreakdown(diasNum)}. Faltam ${missing} dias para 1.095 dias.`;
+        setBadgeState(daysBadge, 'error', `Abaixo de 1.095 dias`);
+      }
+
+      // Google Drive domain warning
+      const driveInfo = parseUrlSafely(f.driveLink);
+      const alertDrive = getEl('alert-drive-domain');
+      if (alertDrive) {
+        alertDrive.hidden = !(f.driveLink.trim().length > 0 && driveInfo.valid && !driveInfo.isDrive);
+      }
+
+      // Char counter
+      const counter = getEl('sintese-counter');
+      if (counter) {
+        counter.textContent = `${(f.sintesePlano || '').length} / 600 caracteres`;
+      }
+
+      // Sidebar checklist updates
+      const chkCat = getEl('chk-cat');
+      const chkDias = getEl('chk-dias');
+      const chkForm = getEl('chk-form');
+      const chkDrive = getEl('chk-drive');
+      const chkLgpd = getEl('chk-lgpd');
+
+      let okCount = 0;
+      let hasBlocker = false;
+
+      if (f.categoria === 'A' || f.categoria === 'F') {
+        setBadgeState(chkCat, 'ok', `Cat. ${f.categoria}`);
+        okCount++;
+      } else if (f.categoria === 'OUTRA') {
+        setBadgeState(chkCat, 'error', `Inelegível`);
+        hasBlocker = true;
+      } else {
+        setBadgeState(chkCat, 'pending', `Pendente`);
+      }
+
+      if (f.diasDocencia !== '' && !isNaN(diasNum)) {
+        if (diasNum >= MIN_DOCENCIA_DIAS && f.confirmaDeclaracaoTempo) {
+          setBadgeState(chkDias, 'ok', `${diasNum} dias`);
+          okCount++;
+        } else if (diasNum < MIN_DOCENCIA_DIAS) {
+          setBadgeState(chkDias, 'error', `${diasNum} dias`);
+          hasBlocker = true;
+        } else {
+          setBadgeState(chkDias, 'pending', `Falta declaração`);
+        }
+      } else {
+        setBadgeState(chkDias, 'pending', `Pendente`);
+      }
+
+      if (f.formacao === 'nenhuma') {
+        setBadgeState(chkForm, 'error', `Não atende`);
+        hasBlocker = true;
+      } else if (f.formacao && f.instituicao.trim() && f.anoConclusao.trim() && (f.formacao !== 'efape' || f.cursoEfape.trim())) {
+        setBadgeState(chkForm, 'ok', `Comprovada`);
+        okCount++;
+      } else if (f.formacao) {
+        setBadgeState(chkForm, 'pending', `Completar dados`);
+      } else {
+        setBadgeState(chkForm, 'pending', `Pendente`);
+      }
+
+      const docsComplete = f.docDiploma && f.docTempo && f.docPlano;
+      if (driveInfo.valid && docsComplete) {
+        setBadgeState(chkDrive, 'ok', driveInfo.isDrive ? `Drive OK` : `Link OK`);
+        okCount++;
+      } else if (f.driveLink.trim() && !driveInfo.valid) {
+        setBadgeState(chkDrive, 'error', `URL inválida`);
+      } else {
+        setBadgeState(chkDrive, 'pending', `Pendente`);
+      }
+
+      if (f.aceiteLgpd && f.aceiteEdital) {
+        setBadgeState(chkLgpd, 'ok', `Aceito`);
+        okCount++;
+      } else {
+        setBadgeState(chkLgpd, 'pending', `Pendente`);
+      }
+
+      const verdictTitle = getEl('elig-verdict-title');
+      const verdictDesc = getEl('elig-verdict-desc');
+      const eligPanel = getEl('eligibility-panel');
+      const readiness = getEl('submit-readiness');
+
+      if (hasBlocker) {
+        if (verdictTitle) verdictTitle.textContent = `Critério não atendido`;
+        if (verdictDesc) verdictDesc.textContent = `Há um critério eliminatório do Edital não atendido (categoria, tempo mínimo de 1.095 dias ou formação).`;
+        if (eligPanel) eligPanel.style.borderLeftColor = 'var(--error)';
+        if (readiness) readiness.textContent = `Revise os critérios indicados no painel antes de enviar.`;
+      } else if (okCount === 5) {
+        if (verdictTitle) verdictTitle.textContent = `Elegível (${okCount}/5 critérios)`;
+        if (verdictDesc) verdictDesc.textContent = `Requisitos principais do Edital atendidos. Confira seus dados pessoais e clique em Enviar inscrição.`;
+        if (eligPanel) eligPanel.style.borderLeftColor = 'var(--positive)';
+        if (readiness) readiness.textContent = `Critérios atendidos — pronto para envio.`;
+      } else {
+        if (verdictTitle) verdictTitle.textContent = `Checklist (${okCount}/5 critérios)`;
+        if (verdictDesc) verdictDesc.textContent = `Acompanhe abaixo o atendimento aos critérios exigidos pelo Edital 2027.`;
+        if (eligPanel) eligPanel.style.borderLeftColor = 'var(--tertiary)';
+        if (readiness) readiness.textContent = `Botão habilitado: clique em Enviar inscrição para validar e registrar.`;
+      }
+    }
+
+    function clearFieldErrors() {
+      document.querySelectorAll('.field-group--error').forEach((fg) => {
+        fg.classList.remove('field-group--error');
+      });
+      document.querySelectorAll('.field-error').forEach((err) => {
+        err.hidden = true;
+        err.textContent = '';
+      });
+      const summary = getEl('error-summary');
+      const list = getEl('error-summary-list');
+      if (summary) summary.hidden = true;
+      if (list) list.innerHTML = '';
+    }
+
+    function validateAll() {
+      collectFormData();
+      clearFieldErrors();
+      const f = appData.fields;
+      const errors = [];
+
+      function addError(fgId, errId, focusId, message) {
+        errors.push({ fgId, errId, focusId, message });
+      }
+
+      if (f.nome.trim().length < 5) {
+        addError('fg-nome', 'err-nome', 'nome', `Informe seu nome completo (mínimo 5 caracteres).`);
+      }
+
+      if (!isValidCpfDigits(f.cpf)) {
+        addError('fg-cpf', 'err-cpf', 'cpf', `Informe um CPF válido com 11 dígitos.`);
+      }
+
+      if (f.rg.trim().length < 5) {
+        addError('fg-rg', 'err-rg', 'rg', `Informe o número do RG com dígito.`);
+      }
+
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim())) {
+        addError('fg-email', 'err-email', 'email', `Informe um endereço de e-mail válido.`);
+      }
+
+      if (f.telefone.replace(/\D/g, '').length < 10) {
+        addError('fg-telefone', 'err-telefone', 'telefone', `Informe um telefone válido com DDD (10 ou 11 dígitos).`);
+      }
+
+      if (f.escola.trim().length < 3) {
+        addError('fg-escola', 'err-escola', 'escola', `Informe a Unidade Escolar de sede ou classificação.`);
+      }
+
+      if (!f.categoria) {
+        addError('fg-categoria', 'err-categoria', 'cat-a', `Selecione sua categoria funcional (Categoria A ou Categoria F).`);
+      } else if (f.categoria === 'OUTRA') {
+        addError('fg-categoria', 'err-categoria', 'cat-a', `Apenas docentes Categoria A (Titular de Cargo) e Categoria F (OFA) podem se inscrever (Item I.2).`);
+      }
+
+      const diasNum = parseInt(f.diasDocencia, 10);
+      if (f.diasDocencia === '' || isNaN(diasNum)) {
+        addError('fg-dias', 'err-dias', 'diasDocencia', `Informe o total de dias de efetivo exercício docente na Rede Estadual.`);
+      } else if (diasNum < MIN_DOCENCIA_DIAS) {
+        addError('fg-dias', 'err-dias', 'diasDocencia', `É exigido o mínimo de 1.095 dias (3 anos) de efetivo exercício na docência da rede estadual (Item II.2).`);
+      }
+
+      if (!f.confirmaDeclaracaoTempo) {
+        addError('fg-declaracao-tempo', 'err-declaracao-tempo', 'confirmaDeclaracaoTempo', `Confirme que possui Declaração atualizada de Tempo de Serviço em dias assinada pelo Diretor.`);
+      }
+
+      if (!f.formacao) {
+        addError('fg-formacao', 'err-formacao', 'form-pedagogia', `Selecione a formação acadêmica que atende ao Item II.1.`);
+      } else if (f.formacao === 'nenhuma') {
+        addError('fg-formacao', 'err-formacao', 'form-pedagogia', `É obrigatório possuir ao menos uma das formações acadêmicas previstas no Item II.1 do Edital.`);
+      }
+
+      if (f.instituicao.trim().length < 2) {
+        addError('fg-instituicao', 'err-instituicao', 'instituicao', `Informe a instituição de ensino do título apresentado.`);
+      }
+
+      const anoNum = parseInt(f.anoConclusao, 10);
+      if (isNaN(anoNum) || anoNum < 1970 || anoNum > 2026) {
+        addError('fg-ano-conclusao', 'err-ano-conclusao', 'anoConclusao', `Informe um ano de conclusão válido (entre 1970 e 2026).`);
+      }
+
+      if (f.formacao === 'efape' && f.cursoEfape.trim().length < 3) {
+        addError('fg-curso-efape', 'err-curso-efape', 'cursoEfape', `Informe o nome do curso de Gestão Escolar ofertado pela EFAPE.`);
+      }
+
+      const driveInfo = parseUrlSafely(f.driveLink);
+      if (!f.driveLink.trim()) {
+        addError('fg-drive', 'err-drive', 'driveLink', `Informe o link do Google Drive contendo o Plano de Trabalho e os documentos.`);
+      } else if (!driveInfo.valid) {
+        addError('fg-drive', 'err-drive', 'driveLink', `O endereço do link informado não é válido. Cole a URL completa da pasta ou arquivo no Google Drive.`);
+      }
+
+      if (!f.docDiploma || !f.docTempo || !f.docPlano) {
+        addError('fg-docs-check', 'err-docs-check', 'docDiploma', `Marque os 3 itens confirmando que Diploma/Histórico, Declaração de Tempo e Plano de Trabalho constam no link.`);
+      }
+
+      if (!f.aceiteLgpd || !f.aceiteEdital) {
+        addError('fg-lgpd', 'err-lgpd', 'aceiteLgpd', `É obrigatório aceitar os termos da LGPD (Lei nº 13.709/2018) e declarar ciência das normas do Edital.`);
+      }
+
+      if (errors.length > 0) {
+        const summary = getEl('error-summary');
+        const list = getEl('error-summary-list');
+
+        errors.forEach((err) => {
+          const fg = getEl(err.fgId);
+          const errEl = getEl(err.errId);
+          if (fg) fg.classList.add('field-group--error');
+          if (errEl) {
+            errEl.textContent = err.message;
+            errEl.hidden = false;
+          }
+          if (list) {
+            const li = document.createElement('li');
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'error-summary__link';
+            btn.textContent = err.message;
+            btn.addEventListener('click', function () {
+              const target = getEl(err.focusId);
+              if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                target.focus();
+              }
+            });
+            li.appendChild(btn);
+            list.appendChild(li);
+          }
+        });
+
+        if (summary) {
+          summary.hidden = false;
+          summary.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          summary.focus();
+        }
+        return false;
+      }
+
+      return true;
+    }
+
+    function generateProtocol() {
+      const rand = Math.floor(100000 + Math.random() * 900000);
+      return `URE-CRP-2027-${rand}`;
+    }
+
+    function showReceiptView() {
+      const formEl = getEl('inscricao-form');
+      const receiptEl = getEl('receipt-section');
+      const utilityBar = document.querySelector('.utility-bar');
+      if (formEl) formEl.hidden = true;
+      if (utilityBar) utilityBar.hidden = true;
+      if (receiptEl) receiptEl.hidden = false;
+
+      const protoEl = getEl('receipt-protocol');
+      const timeEl = getEl('receipt-timestamp');
+      const listEl = getEl('receipt-summary-list');
+      const f = appData.fields;
+
+      if (protoEl) protoEl.textContent = appData.protocol || 'URE-CRP-2027-000000';
+      if (timeEl) timeEl.textContent = `Registro confirmado em ${appData.submittedAt || 'data local'} · Período oficial: 14/12/2026 a 08/01/2027`;
+
+      if (listEl) {
+        listEl.innerHTML = '';
+        const rows = [
+          [`Candidato(a)`, f.nome],
+          [`CPF / RG`, `${f.cpf} · RG ${f.rg}`],
+          [`E-mail / Telefone`, `${f.email} · ${f.telefone}`],
+          [`Unidade Escolar sede`, f.escola + (f.disciplina ? ` (${f.disciplina})` : '')],
+          [`Categoria funcional`, CATEGORIA_LABELS[f.categoria] || f.categoria],
+          [`Tempo de docência`, `${f.diasDocencia} dias (${daysToBreakdown(f.diasDocencia)}) — Declaração escolar confirmada`],
+          [`Formação acadêmica`, (FORMACAO_LABELS[f.formacao] || f.formacao) + ` — ${f.instituicao} (${f.anoConclusao})` + (f.formacao === 'efape' && f.cursoEfape ? ` · Curso EFAPE: ${f.cursoEfape}` : '')],
+          [`Link do Google Drive`, f.driveLink],
+          [`Documentos confirmados`, `Diploma e Histórico Escolar; Declaração de Tempo de Serviço (em dias); Plano de Trabalho Simplificado`],
+          [`Síntese do Plano de Trabalho`, f.sintesePlano.trim() ? f.sintesePlano.trim() : `Anexada integralmente na pasta do Google Drive`],
+          [`LGPD e ciência do Edital`, `Aceito expressamente (Lei nº 13.709/2018 e Edital 2027)`]
+        ];
+
+        rows.forEach((pair) => {
+          const div = document.createElement('div');
+          div.className = 'receipt-row';
+          const dt = document.createElement('dt');
+          dt.textContent = pair[0];
+          const dd = document.createElement('dd');
+          dd.textContent = pair[1];
+          div.appendChild(dt);
+          div.appendChild(dd);
+          listEl.appendChild(div);
+        });
+      }
+    }
+
+    function showFormView() {
+      const formEl = getEl('inscricao-form');
+      const receiptEl = getEl('receipt-section');
+      const utilityBar = document.querySelector('.utility-bar');
+      if (formEl) formEl.hidden = false;
+      if (utilityBar) utilityBar.hidden = false;
+      if (receiptEl) receiptEl.hidden = true;
+    }
+
+    // Sem rascunho local: evita deixar dados pessoais em computadores compartilhados.
+    function persistState(labelText) {
+      const indicator = getEl('save-status');
+      if (indicator) indicator.textContent = labelText || '';
+    }
+
+    function buildReceiptText() {
+      const f = appData.fields;
+      const lines = [
+        `COMPROVANTE DE INSCRIÇÃO — VICE-DIRETOR ESCOLAR 2027`,
+        `UNIDADE REGIONAL DE ENSINO — REGIÃO DE CARAPICUÍBA`,
+        `============================================================`,
+        `Protocolo: ${appData.protocol}`,
+        `Registrado em: ${appData.submittedAt}`,
+        `Período do Edital: 14/12/2026 a 08/01/2027`,
+        ``,
+        `1. IDENTIFICAÇÃO E VÍNCULO FUNCIONAL`,
+        `Nome completo: ${f.nome}`,
+        `CPF: ${f.cpf}`,
+        `RG: ${f.rg}`,
+        `E-mail: ${f.email}`,
+        `Telefone: ${f.telefone}`,
+        `Unidade Escolar sede: ${f.escola}`,
+        `Cargo / Componente: ${f.disciplina || 'Não informado'}`,
+        `Categoria funcional: ${CATEGORIA_LABELS[f.categoria] || f.categoria}`,
+        ``,
+        `2. EXPERIÊNCIA DOCENTE`,
+        `Tempo na Rede Estadual: ${f.diasDocencia} dias (${daysToBreakdown(f.diasDocencia)})`,
+        `Declaração escolar em dias assinada pelo Diretor: Confirmada`,
+        ``,
+        `3. FORMAÇÃO ACADÊMICA`,
+        `Título: ${FORMACAO_LABELS[f.formacao] || f.formacao}`,
+        `Instituição / Ano: ${f.instituicao} (${f.anoConclusao})`,
+        f.formacao === 'efape' ? `Curso EFAPE: ${f.cursoEfape}` : ``,
+        ``,
+        `4. GOOGLE DRIVE E DOCUMENTOS`,
+        `Link informado: ${f.driveLink}`,
+        `Arquivos confirmados: Diploma e Histórico; Declaração de Tempo; Plano de Trabalho`,
+        f.sintesePlano.trim() ? `Síntese: ${f.sintesePlano.trim()}` : ``,
+        ``,
+        `5. TERMOS E LGPD`,
+        `Aceite LGPD (Lei nº 13.709/2018): Confirmado`,
+        `Ciência do Edital e Entrevista Estruturada: Confirmada`
+      ].filter(Boolean);
+      return lines.join('\n');
+    }
+
+    let enviando = false;
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      if (enviando) return;
+      const alertEnvio = getEl('alert-envio');
+      if (alertEnvio) alertEnvio.hidden = true;
+
+      if (!validateAll()) return;
+
+      const btn = getEl('btn-submit');
+      const readiness = getEl('submit-readiness');
+      enviando = true;
+      if (btn) { btn.disabled = true; btn.textContent = 'Enviando…'; }
+      if (readiness) readiness.textContent = 'Enviando sua inscrição, aguarde…';
+
+      const restaurar = function () {
+        enviando = false;
+        if (btn) { btn.disabled = false; btn.textContent = 'Enviar inscrição'; }
+      };
+
+      const armadilha = getEl('website');
+      const payload = Object.assign({}, appData.fields, { website: armadilha ? armadilha.value : '' });
+      const controle = new AbortController();
+      const limite = setTimeout(function () { controle.abort(); }, 90000);
+
+      // text/plain evita a verificação prévia (CORS) do navegador; o Apps Script lê o JSON normalmente.
+      // credentials 'omit': não usa a conta Google do candidato (evita o erro de várias contas).
+      fetch(API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(payload),
+        credentials: 'omit',
+        redirect: 'follow',
+        signal: controle.signal
+      })
+        .then(function (r) {
+          if (!r.ok) throw new Error('Servidor indisponível (código ' + r.status + ').');
+          return r.json();
+        })
+        .then(function (res) {
+          clearTimeout(limite);
+          restaurar();
+          if (!res || !res.ok) {
+            mostrarErroEnvio((res && res.erro) ? res.erro : 'Tente novamente em alguns instantes.');
+            return;
+          }
+          appData.submitted = true;
+          appData.protocol = res.protocolo;
+          appData.submittedAt = res.registradoEm;
+          showReceiptView();
+          const receiptEl = getEl('receipt-section');
+          if (receiptEl) receiptEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        })
+        .catch(function (err) {
+          clearTimeout(limite);
+          restaurar();
+          const msg = (err && err.name === 'AbortError')
+            ? 'O envio demorou demais. Verifique sua conexão e tente novamente.'
+            : 'Não foi possível enviar agora. Verifique sua conexão e tente novamente em alguns instantes.';
+          mostrarErroEnvio(msg);
+        });
+    }
+
+    function mostrarErroEnvio(msg) {
+      const box = getEl('alert-envio');
+      const txt = getEl('alert-envio-msg');
+      if (txt) txt.textContent = msg;
+      if (box) {
+        box.hidden = false;
+        box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      refreshDynamicUI();
+    }
+
+    function resetAllData() {
+      appData = {
+        submitted: false,
+        protocol: '',
+        submittedAt: '',
+        fields: {
+          nome: '',
+          cpf: '',
+          rg: '',
+          email: '',
+          telefone: '',
+          escola: '',
+          disciplina: '',
+          categoria: '',
+          diasDocencia: '',
+          confirmaDeclaracaoTempo: false,
+          formacao: '',
+          instituicao: '',
+          anoConclusao: '',
+          cursoEfape: '',
+          driveLink: '',
+          docDiploma: false,
+          docTempo: false,
+          docPlano: false,
+          sintesePlano: '',
+          aceiteLgpd: false,
+          aceiteEdital: false
+        }
+      };
+      clearFieldErrors();
+      applyFormDataToDOM();
+      persistState('');
+    }
+
+    function initApp() {
+      applyFormDataToDOM();
+
+      const form = getEl('inscricao-form');
+      if (form) {
+        form.addEventListener('submit', handleFormSubmit);
+        form.addEventListener('input', function (e) {
+          if (e.target && e.target.id === 'cpf') {
+            e.target.value = formatCpf(e.target.value);
+          }
+          if (e.target && e.target.id === 'telefone') {
+            e.target.value = formatPhone(e.target.value);
+          }
+          collectFormData();
+          refreshDynamicUI();
+        });
+        form.addEventListener('change', function () {
+          collectFormData();
+          refreshDynamicUI();
+        });
+      }
+
+      const btnCalc = getEl('btn-calc-dias');
+      if (btnCalc) {
+        btnCalc.addEventListener('click', function () {
+          const dtInput = getEl('dataInicioCalc');
+          const diasInput = getEl('diasDocencia');
+          if (!dtInput || !dtInput.value || !diasInput) return;
+          const start = new Date(dtInput.value + 'T00:00:00');
+          const ref = new Date('2026-12-14T00:00:00');
+          const diffDays = Math.floor((ref.getTime() - start.getTime()) / (1000 * 60 * 60 * 24));
+          if (diffDays >= 0) {
+            diasInput.value = String(diffDays);
+            collectFormData();
+            refreshDynamicUI();
+          }
+        });
+      }
+
+      const btnReset = getEl('btn-reset-form');
+      if (btnReset) {
+        btnReset.addEventListener('click', function () {
+          if (btnReset.dataset.armed !== 'true') {
+            btnReset.dataset.armed = 'true';
+            btnReset.textContent = `Clique novamente para limpar`;
+            setTimeout(function () {
+              if (btnReset.dataset.armed === 'true') {
+                btnReset.dataset.armed = 'false';
+                btnReset.textContent = `Limpar formulário`;
+              }
+            }, 4000);
+            return;
+          }
+          btnReset.dataset.armed = 'false';
+          btnReset.textContent = `Limpar formulário`;
+          resetAllData();
+        });
+      }
+
+      const btnPrint = getEl('btn-print-receipt');
+      if (btnPrint) {
+        btnPrint.addEventListener('click', function () { window.print(); });
+      }
+
+      const btnNew = getEl('btn-new-submission');
+      if (btnNew) {
+        btnNew.addEventListener('click', function () {
+          if (btnNew.dataset.armed !== 'true') {
+            btnNew.dataset.armed = 'true';
+            btnNew.textContent = `Confirmar nova inscrição`;
+            setTimeout(function () {
+              if (btnNew.dataset.armed === 'true') {
+                btnNew.dataset.armed = 'false';
+                btnNew.textContent = `Iniciar nova inscrição`;
+              }
+            }, 4000);
+            return;
+          }
+          btnNew.dataset.armed = 'false';
+          btnNew.textContent = `Iniciar nova inscrição`;
+          resetAllData();
+        });
+      }
+
+      const btnExport = getEl('btn-export-receipt');
+      if (btnExport) {
+        btnExport.addEventListener('click', function () {
+          const text = buildReceiptText();
+          const filename = `comprovante-vice-diretor-carapicuiba-2027.txt`;
+          {
+            const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+          }
+        });
+      }
+
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+
+
+</body></html>
