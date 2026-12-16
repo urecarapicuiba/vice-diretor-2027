@@ -1114,7 +1114,7 @@
 
             <div class="field-group" id="fg-formacao">
               <span class="group-label" id="lbl-formacao">Selecione o título que comprova o requisito mínimo (Item II.1) <span class="required-mark">*</span></span>
-              <p class="field-hint">É obrigatório possuir Diploma e Histórico Escolar (e certificado EFAPE, quando aplicável) para anexar na pasta do Google Drive.</p>
+              <p class="field-hint">É obrigatório possuir Diploma e Histórico Escolar (e certificado EFAPE, quando aplicável) para anexar na pasta do Google Drive ou OneDrive.</p>
               <div class="option-list" role="radiogroup" aria-labelledby="lbl-formacao">
                 <label class="option-item" for="form-pedagogia">
                   <input type="radio" id="form-pedagogia" name="formacao" value="pedagogia">
@@ -1187,7 +1187,7 @@
           <section class="form-section" aria-labelledby="step-4-heading">
             <div class="step-heading">
               <span class="step-badge" aria-hidden="true">4</span>
-              <h2 id="step-4-heading">Link do Google Drive — Plano de Trabalho e Documentos</h2>
+              <h2 id="step-4-heading">Link da pasta (Google Drive ou OneDrive) — Plano de Trabalho e Documentos</h2>
             </div>
 
             <div class="inset">
@@ -1200,19 +1200,19 @@
             </div>
 
             <div class="field-group" id="fg-drive">
-              <label for="driveLink">Link do Google Drive com o Plano de Trabalho e documentos digitalizados <span class="required-mark">*</span></label>
-              <p class="field-hint">Cole o endereço completo da pasta ou arquivo compartilhado (exemplo de formato: drive.google.com/drive/folders/...). Configure o acesso como “Qualquer pessoa com o link pode visualizar”.</p>
-              <input type="url" id="driveLink" name="driveLink" placeholder="drive.google.com/drive/folders/..." required="">
+              <label for="driveLink">Link do Google Drive ou OneDrive com o Plano de Trabalho e documentos digitalizados <span class="required-mark">*</span></label>
+              <p class="field-hint">Cole o endereço completo da pasta compartilhada no <strong>Google Drive</strong> (drive.google.com/...) ou no <strong>OneDrive</strong> (onedrive.live.com/..., 1drv.ms/... ou ...sharepoint.com/...). Configure o compartilhamento como “Qualquer pessoa com o link pode visualizar”.</p>
+              <input type="url" id="driveLink" name="driveLink" placeholder="Cole aqui o link da pasta (Google Drive ou OneDrive)" required="">
               <p class="field-error" id="err-drive" hidden=""></p>
             </div>
 
             <div class="inset inset--warning" id="alert-drive-domain" hidden="">
               <strong class="status-text--warning">Verifique o endereço informado</strong>
-              <p class="legal-note">O endereço informado é válido, porém não pertence ao domínio do Google Drive (drive.google.com ou docs.google.com). Confira se o link dá acesso direto aos arquivos solicitados.</p>
+              <p class="legal-note">O endereço informado é válido, porém não parece ser do Google Drive nem do OneDrive. Confira se o link dá acesso direto aos arquivos solicitados.</p>
             </div>
 
             <div class="field-group" id="fg-docs-check">
-              <span class="group-label">Conferência dos arquivos inseridos no Google Drive <span class="required-mark">*</span></span>
+              <span class="group-label">Conferência dos arquivos inseridos na pasta compartilhada <span class="required-mark">*</span></span>
               <p class="field-hint">Confirme que todos os documentos digitalizados abaixo constam no link compartilhado (Item V.5).</p>
               <div class="option-list">
                 <label class="option-item" for="docDiploma">
@@ -1346,7 +1346,7 @@
               <dd><span id="chk-form" class="badge-inline badge-inline--pending">Pendente</span></dd>
             </div>
             <div class="summary-row">
-              <dt>Google Drive + 3 docs</dt>
+              <dt>Link da pasta + 3 docs</dt>
               <dd><span id="chk-drive" class="badge-inline badge-inline--pending">Pendente</span></dd>
             </div>
             <div class="summary-row">
@@ -1497,7 +1497,8 @@
         const parsed = new URL(candidate);
         const validProto = parsed.protocol === 'https:' || parsed.protocol === 'http:';
         const host = parsed.hostname.toLowerCase();
-        const isDrive = host === 'drive.google.com' || host === 'docs.google.com' || host.endsWith('.drive.google.com');
+        const isDrive = host === 'drive.google.com' || host === 'docs.google.com' || host.endsWith('.drive.google.com') ||
+          host === 'onedrive.live.com' || host === '1drv.ms' || host.endsWith('.sharepoint.com');
         return {
           valid: validProto && host.includes('.'),
           isDrive: isDrive,
@@ -1676,7 +1677,7 @@
         setBadgeState(daysBadge, 'error', `Abaixo de 1.095 dias`);
       }
 
-      // Google Drive domain warning
+      // Aviso quando o link não é do Google Drive nem do OneDrive
       const driveInfo = parseUrlSafely(f.driveLink);
       const alertDrive = getEl('alert-drive-domain');
       if (alertDrive) {
@@ -1737,7 +1738,7 @@
 
       const docsComplete = f.docDiploma && f.docTempo && f.docPlano;
       if (driveInfo.valid && docsComplete) {
-        setBadgeState(chkDrive, 'ok', driveInfo.isDrive ? `Drive OK` : `Link OK`);
+        setBadgeState(chkDrive, 'ok', driveInfo.isDrive ? `Pasta OK` : `Link OK`);
         okCount++;
       } else if (f.driveLink.trim() && !driveInfo.valid) {
         setBadgeState(chkDrive, 'error', `URL inválida`);
@@ -1861,9 +1862,9 @@
 
       const driveInfo = parseUrlSafely(f.driveLink);
       if (!f.driveLink.trim()) {
-        addError('fg-drive', 'err-drive', 'driveLink', `Informe o link do Google Drive contendo o Plano de Trabalho e os documentos.`);
+        addError('fg-drive', 'err-drive', 'driveLink', `Informe o link da pasta (Google Drive ou OneDrive) contendo o Plano de Trabalho e os documentos.`);
       } else if (!driveInfo.valid) {
-        addError('fg-drive', 'err-drive', 'driveLink', `O endereço do link informado não é válido. Cole a URL completa da pasta ou arquivo no Google Drive.`);
+        addError('fg-drive', 'err-drive', 'driveLink', `O endereço do link informado não é válido. Cole a URL completa da pasta no Google Drive ou OneDrive.`);
       }
 
       if (!f.docDiploma || !f.docTempo || !f.docPlano) {
@@ -1946,9 +1947,9 @@
           [`Categoria funcional`, CATEGORIA_LABELS[f.categoria] || f.categoria],
           [`Tempo de docência`, `${f.diasDocencia} dias (${daysToBreakdown(f.diasDocencia)}) — Declaração escolar confirmada`],
           [`Formação acadêmica`, (FORMACAO_LABELS[f.formacao] || f.formacao) + ` — ${f.instituicao} (${f.anoConclusao})` + (f.formacao === 'efape' && f.cursoEfape ? ` · Curso EFAPE: ${f.cursoEfape}` : '')],
-          [`Link do Google Drive`, f.driveLink],
+          [`Link da pasta (Drive/OneDrive)`, f.driveLink],
           [`Documentos confirmados`, `Diploma e Histórico Escolar; Declaração de Tempo de Serviço (em dias); Plano de Trabalho Simplificado`],
-          [`Síntese do Plano de Trabalho`, f.sintesePlano.trim() ? f.sintesePlano.trim() : `Anexada integralmente na pasta do Google Drive`],
+          [`Síntese do Plano de Trabalho`, f.sintesePlano.trim() ? f.sintesePlano.trim() : `Anexada integralmente na pasta compartilhada`],
           [`LGPD e ciência do Edital`, `Aceito expressamente (Lei nº 13.709/2018 e Edital 2027)`]
         ];
 
@@ -2010,7 +2011,7 @@
         `Instituição / Ano: ${f.instituicao} (${f.anoConclusao})`,
         f.formacao === 'efape' ? `Curso EFAPE: ${f.cursoEfape}` : ``,
         ``,
-        `4. GOOGLE DRIVE E DOCUMENTOS`,
+        `4. PASTA COMPARTILHADA (GOOGLE DRIVE / ONEDRIVE) E DOCUMENTOS`,
         `Link informado: ${f.driveLink}`,
         `Arquivos confirmados: Diploma e Histórico; Declaração de Tempo; Plano de Trabalho`,
         f.sintesePlano.trim() ? `Síntese: ${f.sintesePlano.trim()}` : ``,
